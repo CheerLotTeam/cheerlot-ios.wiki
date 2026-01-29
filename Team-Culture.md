@@ -35,6 +35,8 @@
   - 내용: 작업 내역 / 변경 사항 / 체크리스트  
   - 최소 1명 이상 리뷰 후 Merge
 
+# Coding-style-guide
+
 ## 연산 프로퍼티 (기본 선택)
 사용 시나리오:
 - 화면 섹션 구분 (header, content, footer)
