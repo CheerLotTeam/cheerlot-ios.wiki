@@ -1,6 +1,6 @@
-# 🍀 Git Flow
+# 🍀 Tema Culture
 > 쳐랏 팀은 안정적인 협업을 위해 **Git Flow** 브랜치 전략을 사용합니다.  
-
+## Git Flow
 ### 📌 주요 브랜치
 - **main**  
   - 실제 배포가 이루어지는 브랜치  
@@ -35,16 +35,16 @@
   - 내용: 작업 내역 / 변경 사항 / 체크리스트  
   - 최소 1명 이상 리뷰 후 Merge
 
-# Coding-style-guide
+## 🍀 Coding-style-guide
 
-## 연산 프로퍼티 (기본 선택)
+### 연산 프로퍼티 (기본 선택)
 사용 시나리오:
 - 화면 섹션 구분 (header, content, footer)
 - State/ViewModel 직접 접근 필요
 - 파라미터 불필요
 - 단순 레이아웃 그룹핑
 
-## 메서드 (파라미터 필요 시)
+### 메서드 (파라미터 필요 시)
 사용 시나리오:
 - ForEach/List에서 반복 렌더링
 - 파라미터로 동적 처리
