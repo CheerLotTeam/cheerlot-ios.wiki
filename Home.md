@@ -3,7 +3,7 @@
 
 ---
 
-## ⚾️ Wiki 목차
+## 📃 Wiki 목차
 
 ### 🔍 프로젝트 개요
 - [Architecture Overview](./Architecture-Overview)
