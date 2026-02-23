@@ -14,5 +14,5 @@
 ### 🥃 Liquid Glass
 
 ### 🍀 Team Culture
-- [Team Culture]
+- [Team Culture](https://github.com/CheerLotTeam/cheerlot-ios/wiki/Team-Culture)
 ---
