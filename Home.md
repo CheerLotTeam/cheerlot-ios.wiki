@@ -13,4 +13,6 @@
 
 ### 🥃 Liquid Glass
 
+### 🍀 Team Culture
+- [Team Culture]
 ---
