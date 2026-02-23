@@ -14,5 +14,6 @@
 ### 🥃 Liquid Glass
 - [Icon Composer로 Liquid Glass 대응하기](https://velog.io/@sj8971/iOS-Icon-Composer%EB%A1%9C-Liquid-Glass-%EB%8C%80%EC%9D%91%ED%95%98%EA%B8%B0)
 
-### 🍀 [Team Culture](https://github.com/CheerLotTeam/cheerlot-ios/wiki/Team-Culture)
+### 🍀 팀 문화
+- [Team Culture](https://github.com/CheerLotTeam/cheerlot-ios/wiki/Team-Culture)
 ---
