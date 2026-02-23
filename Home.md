@@ -8,9 +8,9 @@
 ### 🔍 프로젝트 개요
 - [Architecture Overview](./Architecture-Overview)
 
-### Fastlane 적용하기
+### Fastlane
 - [fastlane match로 팀원들과 인증서 공유하기](https://velog.io/@sj8971/Fastlane-fastlane-match%EB%A1%9C-%ED%8C%80%EC%9B%90%EB%93%A4%EA%B3%BC-%EC%9D%B8%EC%A6%9D%EC%84%9C-%EA%B3%B5%EC%9C%A0%ED%95%98%EA%B8%B0)
 
-### Liquid Glass 적용하기
+### Liquid Glass
 
 ---
